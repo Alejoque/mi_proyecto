@@ -1,0 +1,4 @@
+/* App-specific styles (mostly handled via Tailwind in index.css) */
+.App {
+  min-height: 100vh;
+}

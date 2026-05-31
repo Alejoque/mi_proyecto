@@ -1,0 +1,81 @@
+{
+  "project_context": {
+    "domain": "Industrial Electrical Supplies Store (B2B/B2C)",
+    "target_audience": "Electricians, contractors, engineers, construction professionals in Colombia",
+    "theme": "light",
+    "archetype": "Archetype 4 (Swiss & High-Contrast) adapted with Industrial Green",
+    "emotional_tone": "Authoritative, reliable, precise, professional, approachable",
+    "core_action": "WhatsApp Quote Request (Pedir cotización)"
+  },
+  "colors": {
+    "primary": "#047857",
+    "primary_foreground": "#FFFFFF",
+    "whatsapp_brand": "#25D366",
+    "whatsapp_foreground": "#000000",
+    "background": "#FAFAFA",
+    "surface": "#FFFFFF",
+    "border": "#E5E7EB",
+    "text_main": "#0F172A",
+    "text_muted": "#64748B",
+    "accent_warning": "#EA580C"
+  },
+  "typography": {
+    "fonts": {
+      "headings": "Cabinet Grotesk",
+      "body": "IBM Plex Sans"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tighter font-black",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-bold",
+      "h3": "text-xl sm:text-2xl tracking-tight font-semibold",
+      "body": "text-base leading-relaxed text-slate-700",
+      "labels": "text-xs tracking-[0.2em] uppercase font-bold text-slate-500"
+    }
+  },
+  "spacing_and_layout": {
+    "philosophy": "Generous Spacing (p-8, p-12) for breathing room. Strict grid hierarchy for catalog.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grids": {
+      "bento_marketing": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8 md:gap-12",
+      "catalog_grid": "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"
+    }
+  },
+  "surfaces_and_components": {
+    "header": "Crystal Glassmorphism: backdrop-blur-xl bg-white/80 border-b border-slate-200/50. Sticky top. z-50.",
+    "top_bar": "Solid dark green (bg-[#064E3B] text-white) for contact details.",
+    "product_cards": "Grid Borders (Technical Look): Flat background, 1px subtle border, no shadow by default. Hover: slight lift (-translate-y-1), border-emerald-500/50, shadow-lg.",
+    "buttons": {
+      "primary": "bg-emerald-700 hover:bg-emerald-800 text-white rounded-none (or max rounded-sm) for industrial feel. Add arrow icon.",
+      "whatsapp": "bg-[#25D366] hover:bg-[#20bd5a] text-black font-bold flex items-center gap-2 rounded-full shadow-lg"
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "All cards need hover states. Buttons must have lighter/darker active states.",
+    "transitions": "transition-all duration-300 ease-in-out for cards and buttons."
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Clean, sharp, technical."
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.unsplash.com/photo-1713557112617-e12d67bddc3a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxlbGVjdHJpY2FsJTIwZW5naW5lZXJpbmclMjBibHVlcHJpbnR8ZW58MHx8fHwxNzc4Mzc5NDE3fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Electrical engineering blueprint overlay (use with heavy white/gray overlay for text readability)"
+    },
+    "categories": {
+      "transformadores": "https://images.unsplash.com/photo-1758758184258-fe390c93d1ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwZWxlY3RyaWNhbCUyMHRyYW5zZm9ybWVyfGVufDB8fHx8MTc3ODM3OTM4N3ww&ixlib=rb-4.1.0&q=85",
+      "cables": "https://images.unsplash.com/photo-1584809923235-fabdba83d1df?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxlbGVjdHJpY2FsJTIwY2FibGVzJTIwd2lyZXN8ZW58MHx8fHwxNzc4Mzc5Mzg3fDA&ixlib=rb-4.1.0&q=85",
+      "breakers_protecciones": "https://images.unsplash.com/photo-1761251947512-a293e482919f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTJ8MHwxfHNlYXJjaHwxfHxjaXJjdWl0JTIwYnJlYWtlciUyMHBhbmVsfGVufDB8fHx8MTc3ODM3OTM4OHww&ixlib=rb-4.1.0&q=85",
+      "tuberia_metalica": "https://images.unsplash.com/photo-1770910195585-825a1181a704?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwyfHxpbmR1c3RyaWFsJTIwd2FyZWhvdXNlJTIwcmFja3N8ZW58MHx8fHwxNzc4Mzc5NDE3fDA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use standard JS not TSX for React components.",
+    "Create a top bar above the nav with contact info (email, phone).",
+    "Ensure sticky WhatsApp button is fixed to bottom right (z-[100]).",
+    "Replace traditional 'Add to Cart' with 'Pedir cotización' pointing to wa.me/+573194660493?text=[encoded_string].",
+    "Avoid generic 'Bootstrap green' - stick strictly to the emerald palette defined.",
+    "Ensure all interactive elements have data-testid attributes (e.g. data-testid='whatsapp-fab-button').",
+    "Use raw HTML/Tailwind for the Hero section, avoiding standard Shadcn rigid cards for creative layouts."
+  ]
+}
